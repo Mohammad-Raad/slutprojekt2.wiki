@@ -13,6 +13,11 @@ Förutom Bittravel loggan, så ska typsnittet och STANDARD stilen vara svart, sa
 
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _(sidans meny)_
 * Knappar ska ha font storleken 14px då detta är enklast, dem ska även ha tjock text (bold) för att indikera att dem är viktiga. 
-* Formulär ska ha standard text storlekar (16px).
-#### Färger
+* Formulär ska ha standard text storlekar (16px), detta gäller även för tooltips.
+***
+# Färger
 Färgtemat är klassisk svart och vit. Färgen svart fungerar som kontrast medans vit ska vara bakgrundsfärgen. Sidan ligger på en svart bakgrund, detta är för att lyfta fram sidan, annars ska vit ofta agera som bakgrund. Man kan även se att svart fungerar som kontrast då knapparna är svarta samt texten på sidan (förutom texten i knappar som är vita då bakgrunden där är svart).
+* Om bakgrunden är vit, ska texten (eller annat innehåll (exklusive bilder och andra naturligt färgade element)) vara färgade svart, och vice versa.
+***
+# Formatering
+Alla väsentliga boxar ska vara placerade och formaterade med flexbox. Sidans innehåll ska gå från toppen till botten och vara placerade bredvid varan från vänster till höger om dem ska vara på samma rad. Objekt som inte är direkt relaterade ska inte vara bredvid varandra (detta medför att nästan allt ska komma efter varandra uppradade i en kolumn).
