@@ -5,3 +5,5 @@ Sidan kommer att vara anpassad för:
 * iPad Mini 4 - 2048x1536 pixlar
 * Desktop (> 1024 px)
 ***
+Huvudsidan
+![](https://raw.githubusercontent.com/Mohammad-Raad/slutprojekt2/8087eb85fc9bf646ca0fc25247544ce3e61aa3f3/misc/IMG_1441.JPG)
