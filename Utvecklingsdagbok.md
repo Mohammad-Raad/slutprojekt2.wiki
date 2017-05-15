@@ -8,7 +8,7 @@
 ***
 
 2017-05-01
-- Done: Formatering och styling på sidan, samt färger, boxar och divvar samt texter placerade, CSS sprites (header och bilden på sidan) och social media knappar. Jag blev även klar med Javascript länkad knapp som öppnar en modal med formulär, som sedan man ska skicka formuläret för att omdirigeras till annan sida med anpassade frågor. 
+- Done: Formatering och styling (och samtliga mockups) på sidan, samt färger, boxar och divvar samt texter placerade, CSS sprites (header och bilden på sidan) och social media knappar. Jag blev även klar med Javascript länkad knapp som öppnar en modal med formulär, som sedan man ska skicka formuläret för att omdirigeras till annan sida med anpassade frågor. 
 - Problem som uppstod var endast formateringen av modalen då det var svårt att göra så den hamnar korrekt över sidan som jag ville. Sedan var det svårt att välja vilken slags formulär jag ville ha, jag valde radio input form. Det största problemet var att koppla och skriva Javascript scripten för att göra en delay funktion.
 - Next: Tooltips, loading gif, formattering och stiler på samtliga element.
 
