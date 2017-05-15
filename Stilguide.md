@@ -14,4 +14,5 @@ Förutom Bittravel loggan, så ska typsnittet och STANDARD stilen vara svart, sa
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _(sidans meny)_
 * Knappar ska ha font storleken 14px då detta är enklast, dem ska även ha tjock text (bold) för att indikera att dem är viktiga. 
 * Formulär ska ha standard text storlekar (16px).
-#### 
+#### Färger
+Färgtemat är klassisk svart och vit. Färgen svart fungerar som kontrast medans vit ska vara bakgrundsfärgen. Sidan ligger på en svart bakgrund, detta är för att lyfta fram sidan, annars ska vit ofta agera som bakgrund. Man kan även se att svart fungerar som kontrast då knapparna är svarta samt texten på sidan (förutom texten i knappar som är vita då bakgrunden där är svart).
