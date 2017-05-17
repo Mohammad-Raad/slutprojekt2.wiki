@@ -9,7 +9,7 @@ Förutom Bittravel loggan, så ska typsnittet och STANDARD stilen vara svart, sa
 * Meny texten ska vara 20px i stora bokstäver.
 * Text rubriker ska vara tjock stil (bold), och ha storleken h3 (21px).
 * Footern, och all text i den ska ha en storlek på 13px, då denna text inte är relevant för vardagliga användare.
-* All text som är klickbar, det vill säga är länkar, ska ha reglerna som gäller för alla andra texter, förutom att om man har musen över länken så ska den "highlightas", dvs bli vitare och visa att den är klickbar.
+* All text som är klickbar, det vill säga är länkar, ska ha reglerna som gäller för alla andra texter, förutom att om man har musen över länken så ska den "highlightas", dvs bli vitare och visa att den är klickbar, eftersom det alltid är vit bakgrund mot svart yta (kolla rubriken "färger") så ska texten helt enkelt gå mot 70% synlighet i en intervall av 0s.
 
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _(sidans meny)_
 * Knappar ska ha font storleken 14px då detta är enklast, dem ska även ha tjock text (bold) för att indikera att dem är viktiga. 
@@ -25,5 +25,7 @@ Alla väsentliga boxar ska vara placerade och formaterade med flexbox. Sidans in
 # Knappar
 Knappar följer färg och typografi designen. EN knapps bakgrundsbild ska vara svart och ha en innehållstext vit. Kanterna ska vara spetsiga och knappen ska i helhet vara stilren.
 
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/2017-05-17_14-52-39.png?raw=true)
 
+När man har musen över knappen ska den fungera som en länk och alltså bli vitare, eftersom det alltid ska vara en vit bakgrund mot svarta element, så ska knappen helt enkelt tappa sin synlighet. För att göra detta ska ska knappen gå mot 70% synlighet i en intervall på 0 sekunder och samma med motsatsen, för att då visa att det är en klickbar länk.
 
