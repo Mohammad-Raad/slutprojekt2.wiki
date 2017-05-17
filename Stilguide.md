@@ -25,7 +25,10 @@ Alla väsentliga boxar ska vara placerade och formaterade med flexbox. Sidans in
 # Knappar
 Knappar följer färg och typografi designen. EN knapps bakgrundsbild ska vara svart och ha en innehållstext vit. Kanterna ska vara spetsiga och knappen ska i helhet vara stilren.
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/2017-05-17_14-52-39.png?raw=true)
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/2017-05-17_14-52-39.png?raw=true) _(vanlig knapp)_
 
 När man har musen över knappen ska den fungera som en länk och alltså bli vitare, eftersom det alltid ska vara en vit bakgrund mot svarta element, så ska knappen helt enkelt tappa sin synlighet. För att göra detta ska ska knappen gå mot 70% synlighet i en intervall på 0 sekunder och samma med motsatsen, för att då visa att det är en klickbar länk.
 
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/2017-05-17_15-06-42.png?raw=true) _(fokuserad knapp)_
+
+Alla knappar ska se likadana ut på sidan och ska ha måtten 36x208 px. Med en svart ram på 1 pixel för att göra den stilren och marginal på samtliga sidor med 10px. Text storleken ska vara 14px.
