@@ -21,3 +21,9 @@ Färgtemat är klassisk svart och vit. Färgen svart fungerar som kontrast medan
 ***
 # Formatering
 Alla väsentliga boxar ska vara placerade och formaterade med flexbox. Sidans innehåll ska gå från toppen till botten och vara placerade bredvid varan från vänster till höger om dem ska vara på samma rad. Objekt som inte är direkt relaterade ska inte vara bredvid varandra (detta medför att nästan allt ska komma efter varandra uppradade i en kolumn).
+***
+# Knappar
+Knappar följer färg och typografi designen. EN knapps bakgrundsbild ska vara svart och ha en innehållstext vit. Kanterna ska vara spetsiga och knappen ska i helhet vara stilren.
+
+
+
