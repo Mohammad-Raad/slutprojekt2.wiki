@@ -32,3 +32,10 @@ När man har musen över knappen ska den fungera som en länk och alltså bli vi
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/2017-05-17_15-06-42.png?raw=true) _(fokuserad knapp)_
 
 Alla knappar ska se likadana ut på sidan och ska ha måtten 36x208 px. Med en svart ram på 1 pixel för att göra den stilren och marginal på samtliga sidor med 10px. Text storleken ska vara 14px.
+***
+# Etiketter
+Etiketter eller så kallade "tooltips" ska ha en svart bakgrund med vit text inuti som då följer färg kraven. Storleken på tooltipserna beror helt på längden på självaste tipset, dock som regel så ska texten aldrig bilda mer än en rad (texten du skriver ska få plats på endast en rad). Detta krav ställs då det inte ska vara för mycket text som hjälp, tooltipsen ska bara fungera som litet stöd/förenkling. Som standard storlek ska ett tooltip ha längden 350px, med en padding av 5px på toppen och botten. Höjden beror på textens storlek som är standard 16px inklusive padding.
+
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-17_15-16-35.png?raw=true) _(standard tooltip)_
+
+Tooltipsen ska även ha en pil som pekar mot objektet du har musen över (som är ansvarig att tooltippet blir synligt över huvudtaget). För att ge tooltip karaktär och göra att man inte blandar ihop dem med knappar lika lätt så ska dess kanter vara rundade med 6px.
