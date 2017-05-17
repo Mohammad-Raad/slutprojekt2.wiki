@@ -39,3 +39,6 @@ Etiketter eller så kallade "tooltips" ska ha en svart bakgrund med vit text inu
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-17_15-16-35.png?raw=true) _(standard tooltip)_
 
 Tooltipsen ska även ha en pil som pekar mot objektet du har musen över (som är ansvarig att tooltippet blir synligt över huvudtaget). För att ge tooltip karaktär och göra att man inte blandar ihop dem med knappar lika lätt så ska dess kanter vara rundade med 6px.
+
+Tooltip ska tillämpas vid formulär där en punkt kan vara svår att förstå, det är helt upp till utvecklaren om en punkt är svår att förstå, detta uppnås genom bland annat självbedömning och tester på användare. 
+***
