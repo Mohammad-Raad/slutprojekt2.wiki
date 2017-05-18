@@ -79,7 +79,7 @@ De sociala medier som används ska i regel vara de top tre mest använda sociala
 # Footer
 En footer ska ej vara så märkvärdig och agerar endast som en presenterare vem som utvecklar och äger sidan.
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_12-01-09.png?raw=true)
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_12-01-09.png?raw=true) _standard footer, som befinner sig på startsidan_
 
 * Footern ska ej ta så mycket plats, dock som standard ska den ha en storlek på ca. 10px padding på samtliga sidor exklusive utrymmet som texten tar.
 * Texten ska följa stilguiden för typografi i footer och ska alltså vara 13px.
