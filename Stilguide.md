@@ -83,5 +83,8 @@ En footer ska ej vara så märkvärdig och agerar endast som en presenterare vem
 
 * Footern ska ej ta så mycket plats, dock som standard ska den ha en storlek på ca. 10px padding på samtliga sidor exklusive utrymmet som texten tar.
 * Texten ska följa stilguiden för typografi i footer och ska alltså vara 13px.
+* Footern måste innehålla företagets namn
 * Footern ska inte ha mer än en rad text.
+
+En footer kan även innehålla kontakt information, dock på Bittravel ska detta finnas en "about us" sida där kontakt information kommer att närvara. Det kan även finnas länkar men det är inte nödvändigt.
 ***
