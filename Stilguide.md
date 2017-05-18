@@ -48,3 +48,10 @@ Den enda sortens signaleringarna som sidan utnyttjar är när man väntar på at
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/original_files/loading.gif?raw=true) _loading gif_
 
 Laddings .gifen ska också följa sidans stilguide när det gäller färger och stilrenhet, .gifen ska vara svart om det är en vit bakgrund, och tvärtom vit om det är en svart bakgrund.
+***
+# Formulär
+Formulär ska ha text storleken 16px och på sidan bestå av "radio input" formulär, alltså inte formulär där användaren får fylla in text för att svara på frågor, utan formulär som användaren får bocka av alternativ hen relaterar till. Eftersom Bittravel endast ska ta den information användaren skickat så används denna sorts formulär metod, Bittravel ska sedan presentera alternativen från andra resebyråer som användaren möjligt kan vara intresserad i.
+
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-34-04.png?raw=true) _standard formlär_
+
+Formulär som utvecklaren känner är otydliga eller kan misstolkas ska utrustas med tooltips är till användarens fördel.
