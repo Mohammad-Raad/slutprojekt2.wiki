@@ -64,4 +64,16 @@ Om man är mitt i ett formulär och vill gå till en annan sida som avbryter for
 
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _standard meny_
 
-Såhär ska menyer se ut, dem ska vara enkla att se och följa stilguiden för typografi när det gäller menyer.
+* Såhär ska menyer se ut, dem ska vara enkla att se och följa stilguiden för typografi när det gäller menyer.
+***
+# Header
+Headern ska i regel vara bittravel loggan vid alla tillfällen. Denna ska ha storleken 990x200px. Bredden på headern (990px) ska även tillämpas på sidans bredd. Headern ska även leda till start sidan eller "main" sidan som man kommer till först då testet börjar därifrån.
+***
+# Social media
+Social media ska följa stilguiden när det gäller knappar FÖRUTOM att dessa ska inneha grundfärgen som de olika sociala medierna representerar. Detta görs så att användaren, utifrån den sociala medians logga, ska relatera till just den sociala median.
+
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-49-50.png?raw=true) _sociala medier_
+
+De sociala medier som används ska i regel vara de top tre mest använda sociala medierna för att fler användare ska relatera och använda tycka att sidan är i fas. Varje social media box ska ha måtten 20x20px, de ska även ha en padding på samtliga sidor med 10px. Den sociala medians logga ska vara en font, och vara skriven med storleken 30px, det är upp till utvecklaren att hitta vilken slags font som ska användas så att loggan känns igen, men rekommenderas att använda sidan cdnjs.cloudflare.com som resurs. Det ska även förekomma ett mellanrum mellan boxarna med ca 5px på toppen & botten och 2px höger & vänster.
+***
+# Footer
