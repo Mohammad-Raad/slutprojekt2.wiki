@@ -55,3 +55,13 @@ Formulär ska ha text storleken 16px och på sidan bestå av "radio input" formu
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-34-04.png?raw=true) _standard formlär_
 
 Formulär som utvecklaren känner är otydliga eller kan misstolkas ska utrustas med tooltips är till användarens fördel.
+***
+# Navigering
+Att navigera på sidan ska vara relativt enkelt, för att indikera att användaren är på en specifik sida ska det meny alternativet vara understruket (underlined). Startsidan på Bittravel kan nås genom att trycka på Bittravel headern eller på "Back to start" knappen som kommer att finnas längst upp på en sida om man exempelvis är på "About us" eller dylikt.
+
+
+Om man är mitt i ett formulär och vill gå till en annan sida som avbryter formuläret ska sidan fråga om man vill avbryta formuläret eller inte (detta gäller inte för för testet som frågar vilken slags miljö du vill befinna dig i).
+
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _standard meny_
+
+Såhär ska menyer se ut, dem ska vara enkla att se och följa stilguiden för typografi när det gäller menyer.
