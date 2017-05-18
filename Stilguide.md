@@ -42,3 +42,9 @@ Tooltipsen ska även ha en pil som pekar mot objektet du har musen över (som ä
 
 Tooltip ska tillämpas vid formulär där en punkt kan vara svår att förstå, det är helt upp till utvecklaren om en punkt är svår att förstå, detta uppnås genom bland annat självbedömning och tester på användare. 
 ***
+# Alerter
+Den enda sortens signaleringarna som sidan utnyttjar är när man väntar på att informationen man fyllt i ett formulär ska skickas och processeras så att man kan föras vidare i "testet". När man väntar på att informationen skicka information och få information tillbaks ska en "loading" .gif visas upp för att signalera att informationen bearbetas; detta kommer få användaren att koppla .gifen till att informationen bearbetas (och inte att sidan har hakat upp sig efter de skickat in informationen).
+
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/original_files/loading.gif?raw=true) _loading gif_
+
+Laddings .gifen ska också följa sidans stilguide när det gäller färger och stilrenhet, .gifen ska vara svart om det är en vit bakgrund, och tvärtom vit om det är en svart bakgrund.
