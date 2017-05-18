@@ -45,14 +45,14 @@ Tooltip ska tillämpas vid formulär där en punkt kan vara svår att förstå, 
 # Alerter
 Den enda sortens signaleringarna som sidan utnyttjar är när man väntar på att informationen man fyllt i ett formulär ska skickas och processeras så att man kan föras vidare i "testet". När man väntar på att informationen skicka information och få information tillbaks ska en "loading" .gif visas upp för att signalera att informationen bearbetas; detta kommer få användaren att koppla .gifen till att informationen bearbetas (och inte att sidan har hakat upp sig efter de skickat in informationen).
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/original_files/loading.gif?raw=true) _loading gif_
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/original_files/loading.gif?raw=true) _(loading gif)_
 
 Laddings .gifen ska också följa sidans stilguide när det gäller färger och stilrenhet, .gifen ska vara svart om det är en vit bakgrund, och tvärtom vit om det är en svart bakgrund.
 ***
 # Formulär
 Formulär ska ha text storleken 16px och på sidan bestå av "radio input" formulär, alltså inte formulär där användaren får fylla in text för att svara på frågor, utan formulär som användaren får bocka av alternativ hen relaterar till. Eftersom Bittravel endast ska ta den information användaren skickat så används denna sorts formulär metod, Bittravel ska sedan presentera alternativen från andra resebyråer som användaren möjligt kan vara intresserad i.
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-34-04.png?raw=true) _standard formlär_
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-34-04.png?raw=true) _(standard formlär)_
 
 Formulär som utvecklaren känner är otydliga eller kan misstolkas ska utrustas med tooltips är till användarens fördel.
 ***
@@ -62,7 +62,7 @@ Att navigera på sidan ska vara relativt enkelt, för att indikera att användar
 
 Om man är mitt i ett formulär och vill gå till en annan sida som avbryter formuläret ska sidan fråga om man vill avbryta formuläret eller inte (detta gäller inte för för testet som frågar vilken slags miljö du vill befinna dig i).
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _standard meny_
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-15_10-24-45.png?raw=true) _(standard meny)_
 
 * Såhär ska menyer se ut, dem ska vara enkla att se och följa stilguiden för typografi när det gäller menyer.
 ***
@@ -72,14 +72,14 @@ Headern ska i regel vara bittravel loggan vid alla tillfällen. Denna ska ha sto
 # Social media
 Social media ska följa stilguiden när det gäller knappar FÖRUTOM att dessa ska inneha grundfärgen som de olika sociala medierna representerar. Detta görs så att användaren, utifrån den sociala medians logga, ska relatera till just den sociala median.
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-49-50.png?raw=true) _sociala medier_
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-49-50.png?raw=true) _(sociala medier)_
 
 De sociala medier som används ska i regel vara de top tre mest använda sociala medierna för att fler användare ska relatera och använda tycka att sidan är i fas. Varje social media box ska ha måtten 20x20px, de ska även ha en padding på samtliga sidor med 10px. Den sociala medians logga ska vara en font, och vara skriven med storleken 30px, det är upp till utvecklaren att hitta vilken slags font som ska användas så att loggan känns igen, men rekommenderas att använda sidan _cdnjs.cloudflare.com_ som resurs. Det ska även förekomma ett mellanrum mellan boxarna med ca 5px på toppen & botten och 2px höger & vänster.
 ***
 # Footer
 En footer ska ej vara så märkvärdig och agerar endast som en presenterare vem som utvecklar och äger sidan.
 
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_12-01-09.png?raw=true) _standard footer, som befinner sig på startsidan_
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_12-01-09.png?raw=true) _(standard footer, som befinner sig på startsidan)_
 
 * Footern ska ej ta så mycket plats, dock som standard ska den ha en storlek på ca. 10px padding på samtliga sidor exklusive utrymmet som texten tar.
 * Texten ska följa stilguiden för typografi i footer och ska alltså vara 13px.
