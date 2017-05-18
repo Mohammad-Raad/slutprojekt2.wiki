@@ -74,6 +74,14 @@ Social media ska följa stilguiden när det gäller knappar FÖRUTOM att dessa s
 
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_11-49-50.png?raw=true) _sociala medier_
 
-De sociala medier som används ska i regel vara de top tre mest använda sociala medierna för att fler användare ska relatera och använda tycka att sidan är i fas. Varje social media box ska ha måtten 20x20px, de ska även ha en padding på samtliga sidor med 10px. Den sociala medians logga ska vara en font, och vara skriven med storleken 30px, det är upp till utvecklaren att hitta vilken slags font som ska användas så att loggan känns igen, men rekommenderas att använda sidan cdnjs.cloudflare.com som resurs. Det ska även förekomma ett mellanrum mellan boxarna med ca 5px på toppen & botten och 2px höger & vänster.
+De sociala medier som används ska i regel vara de top tre mest använda sociala medierna för att fler användare ska relatera och använda tycka att sidan är i fas. Varje social media box ska ha måtten 20x20px, de ska även ha en padding på samtliga sidor med 10px. Den sociala medians logga ska vara en font, och vara skriven med storleken 30px, det är upp till utvecklaren att hitta vilken slags font som ska användas så att loggan känns igen, men rekommenderas att använda sidan _cdnjs.cloudflare.com_ som resurs. Det ska även förekomma ett mellanrum mellan boxarna med ca 5px på toppen & botten och 2px höger & vänster.
 ***
 # Footer
+En footer ska ej vara så märkvärdig och agerar endast som en presenterare vem som utvecklar och äger sidan.
+
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/chrome_2017-05-18_12-01-09.png?raw=true)
+
+* Footern ska ej ta så mycket plats, dock som standard ska den ha en storlek på ca. 10px padding på samtliga sidor exklusive utrymmet som texten tar.
+* Texten ska följa stilguiden för typografi i footer och ska alltså vara 13px.
+* Footern ska inte ha mer än en rad text.
+***
