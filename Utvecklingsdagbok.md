@@ -23,5 +23,5 @@
 2017-05-23
 - Done: Anpassat sidan för iPad
 - Var tvungen att ge vissa element negativa margins då de inte skulle passa in i sidan på ett snyggt sätt annars, detta kunde jag inte lösa på något annat sätt då det skulle förstört för iPhone och desktop!
-- Klar
+- Komprimering av css eller html kod..
 ***
