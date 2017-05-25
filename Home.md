@@ -5,6 +5,10 @@ Sidan kommer att vara anpassad för:
 * iPad Mini 4 - 768x1024 pixlar
 * Desktop (> 1024 px)
 ***
-### Huvudsidan
-
-![](https://raw.githubusercontent.com/Mohammad-Raad/slutprojekt2/8087eb85fc9bf646ca0fc25247544ce3e61aa3f3/misc/IMG_1441.JPG)
+### _Ursäkta att mockup bilderna är på sidan_
+### Huvudsidan - Desktop
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image1%20(1).JPG?raw=true)
+### Huvudsidan - iPhone
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image2.JPG?raw=true)
+### Huvudsidan - iPad
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image3.JPG?raw=true)
