@@ -5,7 +5,7 @@ Sidan kommer att vara anpassad för:
 * iPad Mini 4 - 768x1024 pixlar
 * Desktop (> 1024 px)
 ***
-### _Ursäkta att mockup bilderna är på sidan_
+#### _Ursäkta att mockup bilderna är liggandes_
 ### Huvudsidan - Desktop
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image1%20(1).JPG?raw=true)
 ### Huvudsidan - iPhone
