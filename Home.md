@@ -2,10 +2,11 @@ Sidan jag skapar kallas för Bittravel och är en sida gjord för semester entus
 ***
 Sidan kommer att vara anpassad för:
 * iPhone 5/SE - 320x568 pixlar
-* iPad Mini 4 - 768x1024 pixlar
+* iPad - 768x1024 pixlar
 * Desktop (> 1024 px)
 ***
 #### _Ursäkta att mockup bilderna är liggandes_
+### Test video -> https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/test_video.mp4
 ### Huvudsidan - Desktop
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image1%20(1).JPG?raw=true)
 ### Huvudsidan - iPhone
