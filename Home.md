@@ -5,8 +5,10 @@ Sidan kommer att vara anpassad för:
 * iPad - 768x1024 pixlar
 * Desktop (> 1024 px)
 ***
-#### _Ursäkta att mockup bilderna är liggandes_
+### HTML, JS & CSS koden är validerad ✓
 ### Test video -> https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/test_video.mp4
+***
+#### _Ursäkta att mockup bilderna är liggandes_
 ### Huvudsidan - Desktop
 ![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image1%20(1).JPG?raw=true)
 ### Huvudsidan - iPhone
