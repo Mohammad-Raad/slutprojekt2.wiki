@@ -8,10 +8,5 @@ Sidan kommer att vara anpassad för:
 #### HTML, JS & CSS koden är validerad ✓
 #### Test video -> https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/test_video.mp4
 ***
-#### _Ursäkta att mockup bilderna är liggandes_
-### Huvudsidan - Desktop
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image1%20(1).JPG?raw=true)
-### Huvudsidan - iPhone
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image2.JPG?raw=true)
-### Huvudsidan - iPad
-![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/image3.JPG?raw=true)
+### Huvudsidan - På samtliga apparater
+![](https://github.com/Mohammad-Raad/slutprojekt2/blob/master/misc/mockups.jpg?raw=true)
